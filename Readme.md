@@ -1,0 +1,1 @@
+This is my mini-portfolio. It contains various information about me as well as my resume and an article I wrote about cold medicine. This article was one of my pet projects when I worked at Health Canada. 
